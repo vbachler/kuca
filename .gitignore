@@ -1,0 +1,13 @@
+arhiva/
+*.mp4
+*.mov
+*.blend*
+*.glb
+*.tm
+*.skp
+*.skb
+*.log
+tmp/
+node_modules/
+__pycache__/
+.venv/

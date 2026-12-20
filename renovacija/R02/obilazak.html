@@ -1,0 +1,9 @@
+<!doctype html><html lang="hr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Maslinik · R02 · 3D obilazak</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(#fffdf6,#d4dacf);font:14px system-ui;color:#18392d}canvas{position:fixed;inset:0;touch-action:none;cursor:grab}nav,aside,#info{z-index:2;position:fixed;left:50%;transform:translateX(-50%);background:#fffdf6f5;box-shadow:0 6px 26px #16241424;border-radius:16px;display:flex;align-items:center;gap:4px;padding:6px;max-width:96vw;white-space:nowrap}nav{top:16px}aside{bottom:20px}button,a,select{font:inherit;border:0;border-radius:11px;color:inherit;background:transparent;padding:10px 13px;cursor:pointer;text-decoration:none}button:hover,a:hover,select{background:#e8eadd}button.on,a{background:#204739;color:white}a:hover{background:#a64d32}b{padding:0 13px;letter-spacing:2px;font-size:12px}#info{top:45%;padding:20px;font-size:16px}#help{padding:0 10px;font-size:12px}#jump{max-width:35vw}#info[hidden]{display:none}
+@media(max-width:850px){b,#help{display:none}nav,aside{width:max-content;justify-content:center;flex-wrap:wrap;font-size:12px}button,a,select{padding:8px}#jump{max-width:48vw}}
+</style>
+<nav><b>MASLINIK · R02</b><button id="back">←</button><select id="jump" aria-label="Pogled"></select><button id="next">→</button><a id="photo">Renderi</a></nav>
+<aside><button data-l="0">Prizemlje</button><button data-l="1">1. kat</button><button data-l="2">Tavan</button><button data-l="3">Kuća</button><button id="walk">Hodanje</button><span id="help"></span></aside>
+<div id="info">Učitavam kuću…</div>
+<script>window.views=VIEWS</script><script src="R02_model.js"></script><script src="R02_3D.js"></script></html>
