@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 880" width="1160" height="880">
+<rect width="100%" height="100%" fill="#faf8f2"/>
+<style>text{font:18px 'Segoe UI',sans-serif;fill:#223e38;text-anchor:middle}path,rect,ellipse,circle{stroke-linejoin:round} .dim{fill:#944a28;font-size:17px}</style>
+<text x="115" y="58" style="text-anchor:start;font-size:33px;font-weight:600">R03   /   Kupaonica na katu</text><text x="1045" y="56" style="text-anchor:end">Idejni raspored  ·  mjere u cm</text>
+<g transform="translate(85 100)">
+<path d="M60 618V256H387V82H596V100H928V618Z" fill="#ece6d9"/>
+<path d="M227 246H50V628H208M444 628H616M808 628H938V90H785M633 90H606V72H387V246H380" fill="none" stroke="#324940" stroke-width="20"/>
+<path d="M208 628H444M616 628H808" stroke="#6b9b9e" stroke-width="5"/>
+<path d="M66 261H169V538H66Z" fill="#ceab7c"/>
+<g fill="white" stroke="#6a6d61" stroke-width="2">
+<ellipse cx="123" cy="331" rx="35" ry="48"/><ellipse cx="123" cy="467" rx="35" ry="48"/>
+<rect x="306" y="472" width="320" height="140" rx="57"/>
+<rect x="320" y="485" width="292" height="114" rx="47" fill="#f3f5ef"/>
+<rect x="784" y="244" width="125" height="76" rx="38"/><ellipse cx="832" cy="282" rx="34" ry="25"/>
+</g>
+<rect x="888" y="103" width="37" height="312" fill="#c6beac"/>
+<rect x="664" y="416" width="260" height="199" fill="#cee0de"/>
+<path d="M664 615V416H671M816 416H924" stroke="#476e74" fill="none" stroke-width="6"/>
+<rect x="397" y="94" width="197" height="164" fill="#486958"/>
+<path d="M460 95V257" stroke="#faf8f2" stroke-width="3"/>
+<path d="M400 258V344H457V258" stroke="#944a28" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
+<text x="427" y="178" transform="rotate(-90 427 178)" style="fill:white">2 košare</text>
+<text x="526" y="157" style="fill:white">Sušilica</text><text x="526" y="187" style="fill:white">+ perilica</text>
+<text x="495" y="48">Niša 100 × 81</text><text x="708" y="56">Hodnik ↓</text>
+<text x="260" y="177">Garderoba</text><text x="289" y="208">Klizna vrata ↓</text>
+<text x="466" y="550">Kada 160 × 70</text><text x="796" y="525">Tuš 130 × 100</text><text x="739" y="402" class="dim">Ulaz 74</text>
+<text x="830" y="218">WC</text><text x="205" y="400" transform="rotate(-90 205 400)">Dva umivaonika · 138 × 54</text>
+<path d="M426 344V472M414 344H438M414 472H438M535 258V472M523 258H547M523 472H547" fill="none" stroke="#944a28" stroke-width="2"/>
+<text x="402" y="414" class="dim">64</text><text x="567" y="367" class="dim">107</text>
+<path stroke="#496057" d="M60 672H928M60 662V682M928 662V682" fill="none"/><text x="494" y="698">434</text>
+<text x="494" y="752" class="dim">Isprekidano je prikazana izvučena košara. Prolaz do fronte iznosi 64 cm, do ručke 61 cm.</text>
+</g></svg>
