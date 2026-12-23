@@ -4,6 +4,8 @@
 
 | Verzija | Obilazak | Usporedba rendera | Izvještaj |
 | --- | --- | --- | --- |
+| R16 · Otvoreni prolaz | [3D](https://vbachler.github.io/kuca/renovacija/R16/) | [10 rendera](renovacija/R16/Galerija.html) | [Tlocrt](renovacija/R16/nacrt.svg) |
+| R11 · Eksterijer | [3D](renovacija/R11/R11_3D.html) | [Usporedba](renovacija/R11/Usporedba.html) | [PDF](renovacija/R11/report/R11_Eksterijer.pdf) |
 | R03 · Spojena kupaonica | [3D](https://vbachler.github.io/kuca/renovacija/R03/R03_3D.html) | [8 pogleda](https://vbachler.github.io/kuca/renovacija/R03/R03_Kupaonica.html) | [PDF](https://vbachler.github.io/kuca/renovacija/R03/output/pdf/R03_Kupaonica.pdf) |
 | R02 · Terakota i maslina | [3D](https://vbachler.github.io/kuca/renovacija/R02/R02_3D.html) | [45 pogleda](https://vbachler.github.io/kuca/renovacija/R02/R02_Terakota.html) | [PDF](https://vbachler.github.io/kuca/renovacija/R02/output/pdf/R02_Terakota_pregled.pdf) |
 
@@ -17,6 +19,8 @@ R03 sadrži cijelu kuću iz R02 s novom kupaonicom i prilagođenom garderobom na
 
 ## Lokalni pregled
 
-Nakon preuzimanja repozitorija otvori index.html u Chromeu ili Edgeu. HTML i pripadajuće JS datoteke moraju ostati zajedno. Preglednik koristi Three.js 0.170.0. Datoteka modela sadrži gzip-komprimirani GLB u Base64 formatu.
+Za R16 pokreni `python -m http.server 8000` u korijenu projekta i otvori http://localhost:8000/renovacija/R16/ u modernom pregledniku. Model koristi Meshopt i gzip.
+
+Za R02 i R03 nakon preuzimanja repozitorija otvori index.html u Chromeu ili Edgeu. HTML i pripadajuće JS datoteke moraju ostati zajedno. Preglednik koristi Three.js 0.170.0. Datoteka modela sadrži gzip-komprimirani GLB u Base64 formatu.
 
 Python skripte u mapi R02 dokumentiraju ranije faze izrade i ovise o lokalnim datotekama. Fotografije, videozapisi i izvorni arhitektonski nacrti ostaju u privatnoj lokalnoj arhivi.
