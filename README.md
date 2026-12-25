@@ -4,6 +4,7 @@
 
 | Verzija | Obilazak | Usporedba rendera | Izvještaj |
 | --- | --- | --- | --- |
+| R16 · Cijela kuća i atelje | [3D](https://vbachler.github.io/kuca-r16-atelje/) | [59 rendera u 4K](https://vbachler.github.io/kuca-r16-atelje/galerija.html) | [PDF](https://vbachler.github.io/kuca-r16-atelje/R16.pdf) |
 | R16 · Otvoreni prolaz | [3D](https://vbachler.github.io/kuca/renovacija/R16/) | [10 rendera](renovacija/R16/Galerija.html) | [Tlocrt](renovacija/R16/nacrt.svg) |
 | R11 · Eksterijer | [3D](renovacija/R11/R11_3D.html) | [Usporedba](renovacija/R11/Usporedba.html) | [PDF](renovacija/R11/report/R11_Eksterijer.pdf) |
 | R03 · Spojena kupaonica | [3D](https://vbachler.github.io/kuca/renovacija/R03/R03_3D.html) | [8 pogleda](https://vbachler.github.io/kuca/renovacija/R03/R03_Kupaonica.html) | [PDF](https://vbachler.github.io/kuca/renovacija/R03/output/pdf/R03_Kupaonica.pdf) |
